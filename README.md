@@ -66,14 +66,14 @@ My work lives in the **intersections** of these four problems: each dot below is
 | 🟢 | **Keystroke dynamics** · cross-dataset transfer | Models pre-trained across typing cohorts keep strong discrimination (AUROC up to 0.91) on a cohort never seen in development. | [ECAI 2025 workshop](https://link.springer.com/chapter/10.1007/978-3-032-17216-7_6) |
 | 🔴 | **Confounder audit** · voice + tapping | Under a strict, confounder-matched protocol, single-modality voice gains collapse; the voice + tapping fusion survives. Ships a *Responsible Evaluation Checklist*. | under review |
 | 🟠 | **FairPDA** · fair partial-label adaptation | First cross-cohort HC / PD / ALS voice benchmark; external generalisation and gender fairness improve *together*. | [*Pattern Recognition Letters*](https://doi.org/10.1016/j.patrec.2026.11.023) |
-| 🟣 | **HYCA** · hypersphere centre alignment | Learns from modalities that never share a patient, by pulling class prototypes onto a closed-form centre. One scan → a multimodal decision. | accepted, *Pattern Recognition* · short version at a [NeurIPS 2026 workshop](https://gddl-neurips-2026.github.io/) |
+| 🟣 | **HYCA** · hypersphere centre alignment | Learns from modalities that never share a patient, by pulling class prototypes onto a closed-form centre. One scan → a multimodal decision. | accepted, *Pattern Recognition* · short version at a [NeurIPS 2026 workshop](https://neurips.cc/virtual/2026/loc/paris/159340) |
 | 🌈 | **[ADELAI](https://ariannafrancesconi.github.io/ADELAI/)** · prospective study | All four challenges at once, in a real neurology clinic: speech, typed text and keystrokes captured during the routine visit. | [enrolling](https://ariannafrancesconi.github.io/ADELAI/) |
 
 ---
 
 ## 🗞️ Recent news
 
-- **13 Dec 2026** · Poster in Paris at the [Geometric Distributional Deep Learning](https://gddl-neurips-2026.github.io/) workshop, **NeurIPS 2026**: *Closed-Form Circumcenter Alignment for Unpaired Multimodal Distributions on the Hypersphere*, a short paper on our unpaired multimodal learning method
+- **13 Dec 2026** · Poster in Paris at the Geometric Distributional Deep Learning workshop, **NeurIPS 2026**: [*Closed-Form Circumcenter Alignment for Unpaired Multimodal Distributions on the Hypersphere*](https://neurips.cc/virtual/2026/loc/paris/159340), a short paper on our unpaired multimodal learning method
 - 🎓 **1 Dec 2026** · Defended my PhD thesis: *Resilient Multimodal Artificial Intelligence for Healthcare under Real-World Data Challenges*
 - **2026** · HYCA, our method for learning from unpaired multimodal data, accepted in ***Pattern Recognition***
 - **2026** · FairPDA published in ***Pattern Recognition Letters***: [Fairness-Aware Partial-label Domain Adaptation for voice classification of Parkinson's and ALS](https://doi.org/10.1016/j.patrec.2026.11.023)
