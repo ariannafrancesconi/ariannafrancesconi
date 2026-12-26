@@ -84,8 +84,8 @@ def build(name):
     d = "M" + " L".join(f"{x} {y}" for x, y in pts)
     o.append(f'<path id="thread" d="{d}" fill="none" stroke="url(#spark)" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round"/>')
     for r_, op in ((12, 0.25), (6, 1)):
-        o.append(f'<circle r="{r_}" fill="#FFFFFF" fill-opacity="{op}" stroke="#0A2540" stroke-opacity="{0.4 if name == "light" and r_ == 6 else 0}">'
-                 '<animateMotion dur="9s" repeatCount="indefinite"><mpath href="#thread"/></animateMotion>'
+        o.append(f'<circle r="{r_}" opacity="0" fill="#FFFFFF" fill-opacity="{op}" stroke="#0A2540" stroke-opacity="{0.4 if name == "light" and r_ == 6 else 0}">'
+                 '<animateMotion dur="9s" repeatCount="indefinite" path="' + d + '"/>'
                  '<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="9s" repeatCount="indefinite"/></circle>')
 
     for i, (lab, sub, x, y, col) in enumerate(PROJECTS):
